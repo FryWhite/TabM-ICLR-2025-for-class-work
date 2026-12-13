@@ -1,0 +1,37 @@
+{
+  "dataset": "california_housing",
+  "model": "tabm",
+  "seed": 52,
+  "k": 16,
+  "batch_size": 256,
+  "max_epochs": 50,
+  "patience": 8,
+  "learning_rate": 0.002,
+  "max_samples": null,
+  "device": "cpu",
+  "task": "regression",
+  "split_identifier": "e6f74ed94f3ecf36cd90709e16fc87f4b508ec981f6af30176cc6ce76b84ac3f",
+  "git_commit": "1b269614baa9289060b9b2e6f6a0e8264db27c7a",
+  "device_used": "cpu",
+  "n_train": 12384,
+  "n_validation": 4128,
+  "n_test": 4128,
+  "n_features_after_preprocessing": 8,
+  "epochs_run": 50,
+  "training_seconds": 250.78699270000016,
+  "inference_seconds": 0.45261889999983396,
+  "parameter_count": 602256,
+  "peak_python_memory_bytes": 924338,
+  "validation_metrics": {
+    "rmse": 0.5009387585832002,
+    "mae": 0.32966914770871636,
+    "r2": 0.8172480626312746
+  },
+  "test_metrics": {
+    "rmse": 0.5014930893540186,
+    "mae": 0.3291823975343436,
+    "r2": 0.8080787579710829
+  },
+  "status": "success",
+  "error_message": null
+}
