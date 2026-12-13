@@ -1,0 +1,37 @@
+{
+  "dataset": "adult",
+  "model": "hist_gradient_boosting",
+  "seed": 62,
+  "k": 1,
+  "batch_size": 256,
+  "max_epochs": 50,
+  "patience": 8,
+  "learning_rate": 0.002,
+  "max_samples": null,
+  "device": "cpu",
+  "task": "classification",
+  "split_identifier": "01d4d0c3742592ac99ab15bc506f7fdb2d8056e3305d74584facd9d23b911a47",
+  "git_commit": "1b269614baa9289060b9b2e6f6a0e8264db27c7a",
+  "device_used": "cpu",
+  "n_train": 29304,
+  "n_validation": 9769,
+  "n_test": 9769,
+  "n_features_after_preprocessing": 104,
+  "epochs_run": 0,
+  "training_seconds": 1.8876312000002144,
+  "inference_seconds": 0.045055800000227464,
+  "parameter_count": 0,
+  "peak_python_memory_bytes": 69670921,
+  "validation_metrics": {
+    "roc_auc": 0.9274967377881812,
+    "macro_f1": 0.8146272733018776,
+    "log_loss": 0.2793523987286949
+  },
+  "test_metrics": {
+    "roc_auc": 0.9288893520416345,
+    "macro_f1": 0.8191851826766897,
+    "log_loss": 0.2766464689362515
+  },
+  "status": "success",
+  "error_message": null
+}

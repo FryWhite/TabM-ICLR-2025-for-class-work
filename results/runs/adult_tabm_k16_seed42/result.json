@@ -1,0 +1,37 @@
+{
+  "dataset": "adult",
+  "model": "tabm",
+  "seed": 42,
+  "k": 16,
+  "batch_size": 256,
+  "max_epochs": 50,
+  "patience": 8,
+  "learning_rate": 0.002,
+  "max_samples": null,
+  "device": "cpu",
+  "task": "classification",
+  "split_identifier": "01d4d0c3742592ac99ab15bc506f7fdb2d8056e3305d74584facd9d23b911a47",
+  "git_commit": "1b269614baa9289060b9b2e6f6a0e8264db27c7a",
+  "device_used": "cpu",
+  "n_train": 29304,
+  "n_validation": 9769,
+  "n_test": 9769,
+  "n_features_after_preprocessing": 104,
+  "epochs_run": 15,
+  "training_seconds": 178.6189604000001,
+  "inference_seconds": 1.0453941999985545,
+  "parameter_count": 661152,
+  "peak_python_memory_bytes": 1590801,
+  "validation_metrics": {
+    "roc_auc": 0.9131638768019315,
+    "macro_f1": 0.7948533567494502,
+    "log_loss": 0.3067026436328888
+  },
+  "test_metrics": {
+    "roc_auc": 0.9141678578364351,
+    "macro_f1": 0.7997850995863874,
+    "log_loss": 0.3047614097595215
+  },
+  "status": "success",
+  "error_message": null
+}
