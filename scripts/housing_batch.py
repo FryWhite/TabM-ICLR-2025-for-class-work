@@ -14,12 +14,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-root = Path(
-    os.environ.setdefault(
-        "TABM_DATA_HOME",
-        "D:/DeepLearningTools/datasets/statlib" if os.name == "nt" else "cache/statlib",
-    )
-)
+root = Path(os.environ.setdefault("TABM_DATA_HOME", "./data/cache/statlib"))
 root.mkdir(parents=True, exist_ok=True)
 archive = root / "houses.zip"
 if not archive.exists():

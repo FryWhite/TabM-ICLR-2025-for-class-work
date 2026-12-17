@@ -10,7 +10,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
-$toolsRoot = 'D:\DeepLearningTools'
+$toolsRoot = if ($env:DL_TOOLS_HOME) { $env:DL_TOOLS_HOME } else { Join-Path $projectRoot '.tools' }
 $condaExe = Join-Path $toolsRoot 'Miniconda3\Scripts\conda.exe'
 $envsRoot = Join-Path $toolsRoot 'conda-envs'
 $packagesRoot = Join-Path $toolsRoot 'conda-pkgs'
@@ -61,7 +61,7 @@ if ($DryRun) {
 }
 
 if (-not (Test-Path -LiteralPath $condaExe)) {
-    throw "没有找到 Miniconda：$condaExe。请先运行 scripts\Install-Miniconda.ps1。"
+    throw "没有找到 Miniconda：$condaExe。请先安装 Miniconda，并将环境变量 DL_TOOLS_HOME 指向其安装目录（默认使用项目内相对目录 .tools）。"
 }
 if (-not (Test-Path -LiteralPath $environmentFile)) {
     throw "没有找到环境定义：$environmentFile"

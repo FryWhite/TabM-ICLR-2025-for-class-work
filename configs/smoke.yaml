@@ -1,0 +1,12 @@
+dataset: california_housing
+model: mlp
+seed: 42
+k: 1
+batch_size: 32
+max_epochs: 1
+patience: 1
+lr: 0.002
+device: cpu
+max_samples: 512
+data_dir: ./data/cache
+output_dir: ./results/smoke-runs
