@@ -1,0 +1,11 @@
+dataset: california_housing
+model: tabm
+seed: 42
+k: 4
+batch_size: 256
+max_epochs: 50
+patience: 8
+lr: 0.002
+device: cpu
+data_dir: ./data/cache
+output_dir: ./results/runs

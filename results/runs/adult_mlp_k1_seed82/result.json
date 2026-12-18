@@ -1,0 +1,37 @@
+{
+  "dataset": "adult",
+  "model": "mlp",
+  "seed": 82,
+  "k": 1,
+  "batch_size": 256,
+  "max_epochs": 50,
+  "patience": 8,
+  "learning_rate": 0.002,
+  "max_samples": null,
+  "device": "cpu",
+  "task": "classification",
+  "split_identifier": "01d4d0c3742592ac99ab15bc506f7fdb2d8056e3305d74584facd9d23b911a47",
+  "git_commit": "1b269614baa9289060b9b2e6f6a0e8264db27c7a",
+  "device_used": "cpu",
+  "n_train": 29304,
+  "n_validation": 9769,
+  "n_test": 9769,
+  "n_features_after_preprocessing": 104,
+  "epochs_run": 14,
+  "training_seconds": 10.836797799999658,
+  "inference_seconds": 0.09882079999988491,
+  "parameter_count": 13698,
+  "peak_python_memory_bytes": 1535762,
+  "validation_metrics": {
+    "roc_auc": 0.9123417890600639,
+    "macro_f1": 0.7939963534124224,
+    "log_loss": 0.3088604509830475
+  },
+  "test_metrics": {
+    "roc_auc": 0.9119083765682776,
+    "macro_f1": 0.7919269831256707,
+    "log_loss": 0.30965718626976013
+  },
+  "status": "success",
+  "error_message": null
+}

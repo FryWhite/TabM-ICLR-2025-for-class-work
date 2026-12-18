@@ -1,0 +1,37 @@
+{
+  "dataset": "california_housing",
+  "model": "hist_gradient_boosting",
+  "seed": 52,
+  "k": 1,
+  "batch_size": 256,
+  "max_epochs": 50,
+  "patience": 8,
+  "learning_rate": 0.002,
+  "max_samples": null,
+  "device": "cpu",
+  "task": "regression",
+  "split_identifier": "e6f74ed94f3ecf36cd90709e16fc87f4b508ec981f6af30176cc6ce76b84ac3f",
+  "git_commit": "1b269614baa9289060b9b2e6f6a0e8264db27c7a",
+  "device_used": "cpu",
+  "n_train": 12384,
+  "n_validation": 4128,
+  "n_test": 4128,
+  "n_features_after_preprocessing": 8,
+  "epochs_run": 0,
+  "training_seconds": 1.0750339000001077,
+  "inference_seconds": 0.018042899999954898,
+  "parameter_count": 0,
+  "peak_python_memory_bytes": 3714614,
+  "validation_metrics": {
+    "rmse": 0.4751740922277315,
+    "mae": 0.3184249261341331,
+    "r2": 0.8355634990968015
+  },
+  "test_metrics": {
+    "rmse": 0.4690251447341821,
+    "mae": 0.31329122369193657,
+    "r2": 0.8321252448314045
+  },
+  "status": "success",
+  "error_message": null
+}

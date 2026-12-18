@@ -1,0 +1,1 @@
+{"config": {"dataset": "adult", "model": "tabm", "seed": 52, "k": 1, "batch_size": 256, "max_epochs": 50, "patience": 8, "learning_rate": 0.002, "max_samples": null, "device": "cpu"}, "source": "d3a0a40676d23072ab9ad235b4592b264c2765c57113f9dd42067517b8745af2"}

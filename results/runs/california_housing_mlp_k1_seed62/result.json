@@ -1,0 +1,37 @@
+{
+  "dataset": "california_housing",
+  "model": "mlp",
+  "seed": 62,
+  "k": 1,
+  "batch_size": 256,
+  "max_epochs": 50,
+  "patience": 8,
+  "learning_rate": 0.002,
+  "max_samples": null,
+  "device": "cpu",
+  "task": "regression",
+  "split_identifier": "e6f74ed94f3ecf36cd90709e16fc87f4b508ec981f6af30176cc6ce76b84ac3f",
+  "git_commit": "1b269614baa9289060b9b2e6f6a0e8264db27c7a",
+  "device_used": "cpu",
+  "n_train": 12384,
+  "n_validation": 4128,
+  "n_test": 4128,
+  "n_features_after_preprocessing": 8,
+  "epochs_run": 50,
+  "training_seconds": 20.44463399999995,
+  "inference_seconds": 0.047174999999924694,
+  "parameter_count": 1281,
+  "peak_python_memory_bytes": 880074,
+  "validation_metrics": {
+    "rmse": 0.5685663141405902,
+    "mae": 0.39279816209654356,
+    "r2": 0.7645737038012145
+  },
+  "test_metrics": {
+    "rmse": 0.5701256243265114,
+    "mae": 0.3902205607197035,
+    "r2": 0.7519528384565601
+  },
+  "status": "success",
+  "error_message": null
+}
